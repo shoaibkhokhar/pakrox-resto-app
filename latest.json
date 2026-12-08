@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/shoaibkhokhar/pakrox-resto-app/releases/download/v1.0.0/pakrox-resto-app.apk",
-  "sha256": "6338dd0e529a88afb01082540617bb0440bc4dc1cc07ec5931a67171d39c1d76",
-  "notes": "Pehli app: hotel mobile par, ya computer se jura hua"
+  "version": "1.1.0",
+  "url": "https://github.com/shoaibkhokhar/pakrox-resto-app/releases/download/v1.1.0/pakrox-resto-app.apk",
+  "sha256": "b1b01abc68e12f009873513c915c39ff8098803f068e0dc4fb828295c6c8c91e",
+  "notes": "Deals, add-ons, drive-thru aur FoodPanda. Har bande ka apna PIN, shift, kitchen ka alag printer, recipe aur lagat, kai phone ek hotel par. Basic mein din ke 15 bill free."
 }
